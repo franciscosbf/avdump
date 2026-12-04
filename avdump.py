@@ -86,7 +86,7 @@ def main():
     parser = ArgumentParser(
         description="extracts geometry from SVG files and dumps as AXML "
         "StreamGeometry elements. SVG filenames are placed in x:Key's "
-        f"without file extension ({SVG_SUFFIX})."
+        f"without file extension ({SVG_SUFFIX})"
     )
     parser.add_argument(
         "-d",
